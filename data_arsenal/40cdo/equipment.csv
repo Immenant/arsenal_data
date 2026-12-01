@@ -25,6 +25,8 @@ SCM_PVS31_W_LC_WP
 SCM_PVS31_W_MC
 SCM_PVS31_W_MC_WP
 SCM_PVS31_W_WP
+SII_MPU5_Radio
+SII_MPU5_Tablet
 sps_black_hornet_01_Static_F
 TFAR_anprc148jem
 TFAR_anprc152
